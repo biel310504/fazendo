@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Painel de Estudos</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">∑</div>
+          <div>
+            <h1>Painel de Estudos</h1>
+            <p>Rotina, revisões e questões</p>
+          </div>
+        </div>
+
+        <nav id="subjectNav" class="subject-nav"></nav>
+
+        <div class="side-actions">
+          <a class="download-link" href="/api/export.csv">Exportar CSV</a>
+          <a class="download-link" href="/api/export.json">Exportar JSON</a>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">Resumo atual</p>
+            <h2 id="pageTitle">Todas as matérias</h2>
+          </div>
+          <div class="search-box">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Buscar tópico, módulo ou matéria">
+          </div>
+        </section>
+
+        <section class="metrics-grid" aria-label="Métricas de progresso">
+          <article class="metric">
+            <span>Total de tópicos</span>
+            <strong id="metricTopics">0</strong>
+          </article>
+          <article class="metric">
+            <span>Estudados</span>
+            <strong id="metricStudied">0</strong>
+          </article>
+          <article class="metric">
+            <span>Revisão 1 dia</span>
+            <strong id="metricReview1">0</strong>
+          </article>
+          <article class="metric">
+            <span>Revisão 7 dias</span>
+            <strong id="metricReview7">0</strong>
+          </article>
+          <article class="metric accent">
+            <span>Taxa de acertos</span>
+            <strong id="metricAccuracy">0%</strong>
+          </article>
+        </section>
+
+        <section class="workspace">
+          <div class="toolbar">
+            <div class="tabs" id="moduleTabs"></div>
+            <div class="status" id="saveStatus">Pronto</div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tópico</th>
+                  <th>Estudo</th>
+                  <th>Revisão 1 dia</th>
+                  <th>Revisão 7 dias</th>
+                  <th>Acertos</th>
+                  <th>Erros</th>
+                  <th>Taxa</th>
+                </tr>
+              </thead>
+              <tbody id="topicRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+

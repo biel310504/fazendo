@@ -1,0 +1,2288 @@
+{
+  "title": "Painel de Estudos",
+  "source": "planilha_estudos.xlsx",
+  "subjects": [
+    {
+      "name": "Cálculo",
+      "modules": [
+        {
+          "name": "Limites",
+          "topics": [
+            {
+              "id": "limites-3",
+              "title": "- 1.1 - Introdução ao Cálculo: O problema da velocidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-4",
+              "title": "- 1.2 - Introdução aos Limites",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-5",
+              "title": "- 1.3 - Limites Laterais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-6",
+              "title": "- 1.4 - Definição Formal de Limites",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-7",
+              "title": "- 1.5 - Propriedades de Limites",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-8",
+              "title": "- 2.1.1 - Limites com 0/0",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-9",
+              "title": "- 2.2.1 - Limites com 0/0 - Conjugado",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-10",
+              "title": "- 2.2.2 - Limites com Módulo",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-11",
+              "title": "- 3.1 - Limites no infinito",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-12",
+              "title": "- 3.2.1 - Indeterminação ∞/∞: Quociente de polinômios",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-13",
+              "title": "- 3.2 - Limites infinitos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-14",
+              "title": "- 3.2.2 - Indeterminação ∞/∞: Divisão com raiz",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-15",
+              "title": "- 3.2.3 - Indeterminação com ∞: Funções Exponenciais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-16",
+              "title": "- 3.2.4 - Indeterminação ∞-∞",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-17",
+              "title": "- 4 - Teorema do Confronto",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-18",
+              "title": "- 5.1 - Limite Fundamental Trigonométrico",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-19",
+              "title": "- 5.2 - Limite Fundamental Exponencial",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-20",
+              "title": "- 6.1 - Continuidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-21",
+              "title": "- 6.2 - Teorema do Valor Intermediário (TVI)",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-22",
+              "title": "- 7.1 - Assíntotas Horizontais e Verticais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "limites-23",
+              "title": "- 7.2 - Assíntotas Oblíquas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            }
+          ]
+        },
+        {
+          "name": "Derivadas",
+          "topics": [
+            {
+              "id": "derivadas-3",
+              "title": "- 1.1 - Definição de Derivada",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-4",
+              "title": "- 1.2 - Interpretação da Derivada e Regras de Derivação",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-5",
+              "title": "- 1.3 - Derivadas de Ordem Superior",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-6",
+              "title": "- 2.1 - Regra da Cadeia",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-7",
+              "title": "- 3.1 - Regra do Produto e do Quociente",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-8",
+              "title": "- 3.1.2 - Demonstração da Regra do Produto",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-9",
+              "title": "- 3.1.3 - Resolvendo Derivadas Desafiadoras",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-10",
+              "title": "- 4.1 - Derivadas Implícitas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-11",
+              "title": "- 4.2 - Derivada de Funções Inversas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-12",
+              "title": "- 5 - Reta Tangente e Reta Normal",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-13",
+              "title": "- 6 - Diferenciabilidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-14",
+              "title": "- 7.1 - L'Hospital",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-15",
+              "title": "- 7.2 - Exemplo: resolvendo o mesmo limite sem e com L'Hospital",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-16",
+              "title": "- 8.1 - Crescimento e Decrescimento",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-17",
+              "title": "- 8.2 - Concavidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-18",
+              "title": "- 8.3 - Máximos e Mínimos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-19",
+              "title": "- 9 - Exemplo: Esboçando o Gráfico de x.e^(-x)",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-20",
+              "title": "- 9 - Esboçando Gráficos (Roteiro passo a passo)",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-21",
+              "title": "- 10.1 - Taxas Relacionadas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-22",
+              "title": "- 11.1 - Otimização",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "derivadas-23",
+              "title": "- 12 - Teorema de Rolle e Teorema do Valor Médio",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            }
+          ]
+        },
+        {
+          "name": "Integrais",
+          "topics": [
+            {
+              "id": "integrais-3",
+              "title": "- 1.1.1 - Primitivas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-4",
+              "title": "- 1.1.2 - Integrais: O problema da área e da velocidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-5",
+              "title": "- 1.1.3 - O que são Integrais?",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-6",
+              "title": "- 1.1.4 - Propriedades de Integrais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-7",
+              "title": "- 1.1.5 - TABELA DE INTEGRAIS",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-8",
+              "title": "- 1.2.1 - Teorema Fundamental do Cálculo I",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-9",
+              "title": "- 1.2.2 - Teorema Fundamental do Cálculo II",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-10",
+              "title": "- 1.3 - Área sob uma Curva",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-11",
+              "title": "- 2.1 - Substituição Simples",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-12",
+              "title": "- 3.1 - Integral por Partes",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-13",
+              "title": "- 4.1 - Frações Parciais I",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-14",
+              "title": "- 4.2 - Frações Parciais II",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-15",
+              "title": "- 4.3 - Complemento: Frações Parciais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-16",
+              "title": "- 5.1 - Integrais de Funções Trigonométricas com Expoentes >1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-17",
+              "title": "- 5.2 - Substituição Trigonométrica",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-18",
+              "title": "- 6.1 - Integrais Impróprias I",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-19",
+              "title": "- 6.2 - Integrais Impróprias II",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-20",
+              "title": "- 7.1 - Áreas entre Curvas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-21",
+              "title": "- 7.2 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-22",
+              "title": "- 7.2 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-23",
+              "title": "- 7.2 - Exemplo 3",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-24",
+              "title": "- 8.1 - Volume do Sólido de Revolução",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-25",
+              "title": "- 8.2 - RESUMO: Volume do Sólido de Revolução",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-26",
+              "title": "- 9.1 - Volumes de Sólidos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-27",
+              "title": "- 9.2 - Comprimento de Arco",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "integrais-28",
+              "title": "- 9.3 - Valor Médio de uma Função",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Física",
+      "modules": [
+        {
+          "name": "Física I",
+          "topics": [
+            {
+              "id": "física-i-3",
+              "title": "1.1 - Introdução à Física Mecânica: Uma visão sobre a Lei da Inércia",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-4",
+              "title": "1.2 - Unidades de Medida e Análise Dimensional",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-5",
+              "title": "1.3 - Algarismos Significativos e Incerteza",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-6",
+              "title": "1.4.1 - Vetores para Física",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-7",
+              "title": "1.4.2 - Decomposição de Vetores - Componentes",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-8",
+              "title": "1.4.3 - Produto Escalar (Vetores)",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-9",
+              "title": "1.4.4 - Produto Vetorial (Vetores)",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-10",
+              "title": "2.1 - Deslocamento e Velocidade Média",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-11",
+              "title": "2.2.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-12",
+              "title": "2.2 - Velocidade Instantânea",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-13",
+              "title": "2.2.2 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-14",
+              "title": "2.3.1 - Exemplo: Análise Gráfica",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-15",
+              "title": "2.3 - Aceleração Média e Instantânea",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-16",
+              "title": "2.4 - Movimento com Aceleração Constante",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-17",
+              "title": "2.5 - Queda Livre",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-18",
+              "title": "2.6 - Relações com Derivadas e Integrais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-19",
+              "title": "2.7 - Velocidade Relativa Unidimensional",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-20",
+              "title": "3.1 - Posição, Deslocamento e Velocidade em 2 ou 3 Dimensões",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-21",
+              "title": "3.1.1 - Exemplo: Deslocamento e Velocidade em 2 Dimensões",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-22",
+              "title": "3.2.1 - Vetor Aceleração",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-23",
+              "title": "3.2.2 - Componentes do Vetor Aceleração",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-24",
+              "title": "3.3 - Velocidade Relativa Bidimensional",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-25",
+              "title": "4.1 - Lançamento Oblíquo",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-26",
+              "title": "4.2 - Lançamento Horizontal",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-27",
+              "title": "5.1 - Movimento Circular Uniforme e Não Uniforme",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-28",
+              "title": "6.1 - Forças",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-29",
+              "title": "6.2.1 - Inércia - Exemplos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-30",
+              "title": "6.2 - 1ª Lei de Newton",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-31",
+              "title": "6.3.1 - Força Peso",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-32",
+              "title": "6.3 - 2ª Lei de Newton",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-33",
+              "title": "6.4 - 3ª Lei de Newton",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-34",
+              "title": "7.1.1 - Diagrama de Corpo Livre e Equilíbrio",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-35",
+              "title": "7.1.1.1 - Exemplo: Equilíbrio em Plano Inclinado",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-36",
+              "title": "7.1.2.1 - Exemplo: Peso Aparente",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-37",
+              "title": "7.1.2 - Dinâmica de Partículas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-38",
+              "title": "7.2.1 - Atrito",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-39",
+              "title": "7.2.2 - Força de Arraste e Velocidade Terminal",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-40",
+              "title": "7.3.1 - Dinâmica do Movimento Circular",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-41",
+              "title": "8.1.1 - Trabalho",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-42",
+              "title": "8.1.2 - Trabalho Total: Positivo, negativo ou nulo",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-43",
+              "title": "8.2 - Energia Cinética: Teorema Trabalho-Energia",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-44",
+              "title": "8.3 - Trabalho e Energia com Forças Variáveis",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-45",
+              "title": "8.4 - Potência",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-46",
+              "title": "9.1 - Energia Potencial Gravitacional",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-47",
+              "title": "9.2 - Energia Potencial Elástica",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-48",
+              "title": "9.3 - Forças Conservativas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-49",
+              "title": "10.1 - Conservação da Energia Mecânica",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-50",
+              "title": "10.1.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-51",
+              "title": "10.1.2 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-52",
+              "title": "10.1.3 - Exemplo 3",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-53",
+              "title": "10.1.4 - Exemplo 4",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-54",
+              "title": "10.2 - Forças Não Conservativas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-55",
+              "title": "10.3 - Relação entre Força e Energia Potencial",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-56",
+              "title": "10.4 - Diagramas de Energia",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-57",
+              "title": "11.1.1 - Momento Linear e Impulso",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-58",
+              "title": "11.1.2.1 - Exemplos de Impulso: Gráficos e Air-Bag",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-59",
+              "title": "11.1.3.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-60",
+              "title": "11.1.2 - Teorema do Impulso-Momento Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-61",
+              "title": "11.1.2.2 - Reflexão: Energia Cinética e Momento Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-62",
+              "title": "11.1.3.2 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-63",
+              "title": "11.1.3 - Conservação do Momento Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-64",
+              "title": "11.1.3.3 - Exemplo 3",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-65",
+              "title": "11.2 - Colisões",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-66",
+              "title": "11.3 - Colisões Inelásticas: Pêndulo Balístico",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-67",
+              "title": "11.4 - Colisão Elástica com Massas Iguais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-68",
+              "title": "11.5 - Colisões Bidimensionais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-69",
+              "title": "12.1.1 - Posição do Centro de Massa",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-70",
+              "title": "12.1.2 - Centro de Massa de Corpos Sólidos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-71",
+              "title": "12.2 - Movimento do Centro de Massa",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-72",
+              "title": "13.1 - Posição, Velocidade e Aceleração Angular",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-73",
+              "title": "13.1.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-74",
+              "title": "13.2 - Rotação com Aceleração Angular Constante",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-75",
+              "title": "13.3 - Cinemática Linear x Angular",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-76",
+              "title": "13.4 - Momento de Inércia",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-77",
+              "title": "13.5 - Teorema dos Eixos Paralelos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-78",
+              "title": "13.6 - Cálculo do Momento de Inércia usando Integrais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-79",
+              "title": "14.1.1 - Torque",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-80",
+              "title": "14.1.2 - Torque como Vetor",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-81",
+              "title": "14.2 - Torque e Aceleração Angular + Polias não Ideais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-82",
+              "title": "14.3 - Rolamento sem Deslizamento",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-83",
+              "title": "15.1 - Momento Angular",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-84",
+              "title": "15.1.1 - Exemplo: Cálculo do Momento Angular e Torque Resultante",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-85",
+              "title": "15.2.1 - Exemplo 1 - Mergulhadora",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-86",
+              "title": "15.2 - Conservação do Momento Angular",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-87",
+              "title": "15.2.2 - Exemplo 2 - Colisão na Porta",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-88",
+              "title": "15.2.3 - Exemplo 3 - Colisão: Asteroide e Terra",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-89",
+              "title": "16.1 - Condições de Equilíbrio",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-90",
+              "title": "16.2.1 - Centro de Gravidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "física-i-91",
+              "title": "16.2.2 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geometria Analítica",
+      "modules": [
+        {
+          "name": "Geometria Analítica",
+          "topics": [
+            {
+              "id": "geometria-analítica-3",
+              "title": "1.1.1 - Matrizes: Tipos e Operações",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-4",
+              "title": "1.1.2 - Determinantes: Regra de Sarrus",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-5",
+              "title": "1.1.3 - Matrizes Inversas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-6",
+              "title": "1.1.4 - Equações Matriciais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-7",
+              "title": "1.2.1 - Propriedades de Determinantes",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-8",
+              "title": "1.2.2 - Teorema de Laplace",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-9",
+              "title": "1.2.4 - Determinante em Blocos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-10",
+              "title": "2.1 - Introdução aos Sistemas Lineares",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-11",
+              "title": "2.2.1 - Calculando Determinantes por Escalonamento",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-12",
+              "title": "2.2 - Escalonamento",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-13",
+              "title": "2.3.1 - Como resolver Sistemas Lineares?: Isolar variáveis e Método de Gauss",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-14",
+              "title": "2.3.2 - Métodos de Gauss e de Gauss-Jordan",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-15",
+              "title": "2.3.3 - Discussão de Sistemas Lineares",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-16",
+              "title": "3.1 - Vetores I",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-17",
+              "title": "3.1 - Vetores II",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-18",
+              "title": "3.2 - Combinação Linear: Vetores LI e LD",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-19",
+              "title": "3.3 - Figuras Geométricas com Vetores: Demonstrações",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-20",
+              "title": "4.1.1 - Produto Escalar",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-21",
+              "title": "4.1.2 - Projeção Ortogonal",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-22",
+              "title": "4.1.3 - Gram-Schmidt",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-23",
+              "title": "4.2.1 - Produto Vetorial",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-24",
+              "title": "4.2.2 - Produto Misto",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-25",
+              "title": "5.1 - Equação Vetorial da Reta",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-26",
+              "title": "5.2 - Equações Paramétricas e Simétricas da Reta",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-27",
+              "title": "6.1 - Planos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-28",
+              "title": "7.1 - Posições Relativas de Retas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-29",
+              "title": "7.2 - Posição Relativa de Reta e Plano",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-30",
+              "title": "7.3 - Posição Relativa de Planos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-31",
+              "title": "7.4 - Intersecções",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-32",
+              "title": "8.1 - Distância entre Pontos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-33",
+              "title": "8.2 - Distância entre Ponto e Reta",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-34",
+              "title": "8.3 - Distância entre Retas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-35",
+              "title": "8.4 - Distância entre Ponto e Plano",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-36",
+              "title": "8.5 - Distância entre Reta e Plano",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-37",
+              "title": "8.6 - Distância entre Planos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-38",
+              "title": "9.1 - Ângulo entre Retas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-39",
+              "title": "9.2 - Ângulo entre Reta e Plano",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-40",
+              "title": "9.3 - Ângulo entre Planos",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-41",
+              "title": "10.1 - Parábolas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-42",
+              "title": "10.1.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-43",
+              "title": "10.1.2 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-44",
+              "title": "10.1.3 - Exemplo 3",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-45",
+              "title": "10.1.4 - Exemplo 4",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-46",
+              "title": "10.1.5 - Exemplo 5: Vértice Deslocado",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-47",
+              "title": "10.2.1 - Elipses",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-48",
+              "title": "10.2.1.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-49",
+              "title": "10.2.1.2 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-50",
+              "title": "10.2.2 - Circunferências",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-51",
+              "title": "10.3.1 - Hipérboles",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-52",
+              "title": "10.3.2 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-53",
+              "title": "10.3.3 - Exemplo 2",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-54",
+              "title": "10.3.4 - Exemplo 3: Hipérbole Deslocada",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-55",
+              "title": "11.1 - Equação Geral das Cônicas: Completando Quadrados",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-56",
+              "title": "11.2 - Cônicas Rotacionadas: Introdução e Demonstração das Relações",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-57",
+              "title": "11.3 - Cônicas Rotacionadas: Exemplo Passo a Passo",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-58",
+              "title": "12.1.1 - Superfícies Esféricas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-59",
+              "title": "12.1.1.1 - Exemplo 1",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-60",
+              "title": "12.1.2 - Posição Relativa entre Superfície Esférica e Ponto",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-61",
+              "title": "12.1.3 - Posição Relativa entre Superfície Esférica e Reta",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-62",
+              "title": "12.1.4 - Posição Relativa entre Superfície Esférica e Plano",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-63",
+              "title": "12.1.5 - Posição Relativa entre Superfícies Esféricas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-64",
+              "title": "13.1 - O que são Quádricas?",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-65",
+              "title": "13.2 - Elipsoide",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-66",
+              "title": "13.3 - Hiperboloide de Uma Folha",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-67",
+              "title": "13.4 - Hiperboloide de Duas Folhas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "geometria-analítica-68",
+              "title": "13.5 - Paraboloide Elíptico e Hiperbólico",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Álgebra Linear",
+      "modules": [
+        {
+          "name": "Álgebra Linear",
+          "topics": [
+            {
+              "id": "álgebra-linear-3",
+              "title": "1.1 - Espaços Vetoriais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-4",
+              "title": "1.1.1 - Exemplo: Verificando os 8 axiomas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-5",
+              "title": "2.1 - Subespaços Vetoriais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-6",
+              "title": "3.1 - Base e Dimensão",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-7",
+              "title": "3.2 - Coordenadas",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-8",
+              "title": "4.1.1 - O que são Transformações Lineares?",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-9",
+              "title": "4.1.2 - Imagem da Transformação Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-10",
+              "title": "4.1.3 - Núcleo da Transformação Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-11",
+              "title": "4.1.4 - Injetividade e Sobrejetividade da Transformação Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-12",
+              "title": "4.1.5 - Teorema Núcleo-Imagem",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-13",
+              "title": "4.1.6 - Posto e Nulidade",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-14",
+              "title": "4.2.1 - Matriz da Transformação Linear",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-15",
+              "title": "4.2.2 - Matriz de Mudança de Base",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-16",
+              "title": "5.1 - Autovalores e Autovetores: Como encontrar?",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-17",
+              "title": "5.2 - Autovalores e Autovetores de uma TL",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-18",
+              "title": "5.4.1 - Como diagonalizar uma matriz?",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-19",
+              "title": "5.4.2 - Diagonalização da TL",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-20",
+              "title": "5.4.3 - Aplicações: Matrizes elevadas a expoentes",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-21",
+              "title": "5.5 - Rotação, Projeção e Reflexão",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-22",
+              "title": "6.1.1 - Axiomas do Produto Interno",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-23",
+              "title": "6.1.2 - Vetores Ortogonais",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-24",
+              "title": "6.2 - Norma e Distância",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-25",
+              "title": "6.3 - Base Ortogonal e Ortonormal",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-26",
+              "title": "6.4 - Ortogonalização de Gram-Schmidt",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            },
+            {
+              "id": "álgebra-linear-27",
+              "title": "6.5 - Complemento Ortogonal",
+              "estudo": "",
+              "revisao_1_dia": "",
+              "revisao_7_dias": "",
+              "acertos": 0,
+              "erros": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
